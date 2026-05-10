@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>mydsclaude</title>
+  <link rel="stylesheet" href="/static/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/styles/atom-one-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/marked/15.0.12/marked.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
+</head>
+<body>
+  <aside id="sidebar">
+    <div id="sidebar-header">
+      <button id="new-chat-btn" title="New chat">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+        <span>New chat</span>
+      </button>
+    </div>
+    <div id="chat-list"></div>
+  </aside>
+
+  <main id="main">
+    <header id="chat-header">
+      <h1 id="chat-title">mydsclaude</h1>
+      <div id="header-right">
+        <select id="model-select">
+          <option value="deepseek-chat">deepseek-chat</option>
+          <option value="deepseek-reasoner">deepseek-reasoner</option>
+        </select>
+      </div>
+    </header>
+
+    <div id="messages-container">
+      <div id="messages"></div>
+    </div>
+
+    <div id="input-area">
+      <div id="attachment-tray"></div>
+      <div id="upload-error" style="display:none"></div>
+      <div id="input-wrapper">
+        <button id="attach-btn" title="Attach files" aria-label="Attach files">＋</button>
+        <textarea id="user-input" rows="1" placeholder="Type your message..." autofocus></textarea>
+        <button id="force-search-btn" title="Force web search">🔍</button>
+        <button id="send-btn" title="Send message">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+        </button>
+      </div>
+      <input type="file" id="file-input" multiple hidden accept=".txt,.md,.py,.js,.ts,.html,.css,.json,.csv,.log,.yml,.yaml,.xml,.ini,.sh,.bat,.sql,.pdf,.docx,.xlsx,.png,.jpg,.jpeg,.gif,.webp,.bmp">
+    </div>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

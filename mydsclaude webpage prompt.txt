@@ -1,0 +1,15 @@
+
+Ask deepsek to create a webpage on my browser that act like claude but suing deepseek api.
+
+❯ I like too use this like a web page in my browser. the web page is a look alike 
+  Claude.ai web browser with the same functionlity as the real Claude.ai using the 
+  all the anthropic environment that is available but using deepseek api. allow me 
+  to have the option to select the various anthropic system like Opus, sonnet, etc.
+  this web page must be able to answer all my queries in the chatbox by searching 
+  images or take screenshot and more. save all chat and let me have the option to    
+  trash any chats that i want.any code that is generated should have a clickable     
+  button to copy or download. I want to launch this webpage from either a bat named  
+  mydsclaude or when I type mydsclaude on the powershellm make sure all fonts are    
+  visible to the human eyes and no white fonts on white background or anything that  
+  can obsure or hide the fonts. the chatbox must not hide any of the result that     
+  return from my chat queries.code the script using python 3.12
